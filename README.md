@@ -1,0 +1,1 @@
+# eor-kydyrbay-nurshat-digital-graphics
